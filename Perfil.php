@@ -89,8 +89,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['mensaje'], $_POST['de
   <h1 class="text-2xl font-bold text-blue-600">SEVIVIVE</h1>
   <div class="space-x-4">
     <a href="index.php" class="text-gray-600 hover:text-blue-600">Inicio</a>
-    <a href="contacto.php" class="text-gray-600 hover:text-blue-600">Contacto</a>
-    <a href="actividades.php" class="text-gray-600 hover:text-blue-600">Actividades</a>
     <a href="Perfil.php" class="text-gray-600 hover:text-blue-600 font-semibold">Tu perfil</a>
     <a href="back/logout.php" class="text-red-500 hover:text-red-700 font-semibold">Salir</a>
   </div>
